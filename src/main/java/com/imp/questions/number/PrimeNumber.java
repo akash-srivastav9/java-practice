@@ -3,23 +3,30 @@ package com.imp.questions.number;
 
 public class PrimeNumber {
 
-    public static boolean isPrime(int n) {
+    public static void main(String[] args) {
 
-        if (n <= 1) {
-            return false;
-        }
+        int num = 19;
+        boolean isPrime = true;
 
-        for (int i = 2; i <= n / i; i++) {
-            if (n % i == 0) {
-                return false;
+        if (num <= 1) {
+            isPrime = false;
+        } else {
+            for (int i = 2; i < num; i++) {
+
+                if (num % i == 0) {
+                    isPrime = false;
+                    break;
+                }
             }
         }
 
-        return true;
-    }
-
-    public static void main(String[] args) {
-        System.out.println(isPrime(17));
+        if (isPrime) {
+            System.out.println(num + " is Prime Number");
+        } else {
+            System.out.println(num + " is Not Prime Number");
+        }
     }
 }
+
+
 

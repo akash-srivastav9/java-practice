@@ -10,9 +10,7 @@ public class ReverseEachWord {
         StringBuilder result = new StringBuilder();
 
         for (String word : words) {
-            result.append(
-                    new StringBuilder(word).reverse()
-            ).append(" ");
+            result.append(new StringBuilder(word).reverse()).append(" ");
         }
 
         System.out.println(result.toString().trim());
